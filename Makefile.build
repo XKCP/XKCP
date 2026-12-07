@@ -23,6 +23,8 @@ http://creativecommons.org/publicdomain/zero/1.0/
     <!-- For the name of the targets, please see the end of this file. -->
 
     <fragment name="common">
+        <h>lib/common/PlSnP-common.h</h>
+        <h>lib/common/SnP-common.h</h>
         <h>lib/common/align.h</h>
         <h>lib/common/brg_endian.h</h>
         <h>lib/common/load-store.h</h>
