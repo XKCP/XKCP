@@ -14,30 +14,36 @@ http://creativecommons.org/publicdomain/zero/1.0/
 
 #include <stdio.h>
 #include "config.h"
-#include "PlSnP-common.h"
-#include "SnP-common.h"
 #ifdef XKCP_has_KeccakP1600
+    #include "SnP-common.h"
     #include "KeccakP-1600-SnP.h"
 #endif
 #ifdef XKCP_has_KeccakP1600times2
+    #include "PlSnP-common.h"
     #include "KeccakP-1600-times2-SnP.h"
 #endif
 #ifdef XKCP_has_KeccakP1600times4
+    #include "PlSnP-common.h"
     #include "KeccakP-1600-times4-SnP.h"
 #endif
 #ifdef XKCP_has_KeccakP1600times8
+    #include "PlSnP-common.h"
     #include "KeccakP-1600-times8-SnP.h"
 #endif
 #ifdef XKCP_has_Xoodoo
+    #include "SnP-common.h"
     #include "Xoodoo-SnP.h"
 #endif
 #ifdef XKCP_has_Xoodootimes4
+    #include "PlSnP-common.h"
     #include "Xoodoo-times4-SnP.h"
 #endif
 #ifdef XKCP_has_Xoodootimes8
+    #include "PlSnP-common.h"
     #include "Xoodoo-times8-SnP.h"
 #endif
 #ifdef XKCP_has_Xoodootimes16
+    #include "PlSnP-common.h"
     #include "Xoodoo-times16-SnP.h"
 #endif
 
